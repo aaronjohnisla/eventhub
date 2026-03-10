@@ -1,18 +1,15 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
+import { Routes, Route } from 'react-router'  // ← 'react-router', not 'react-router-dom'
 import './App.css'
+import Home from './pages/Home'
+import Register from './pages/Register'
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
-
-    <div>
-      <h1>MAAYONG BUNTAG </h1>
-      <p>SA IMONG TANAN </p>
-    </div>
-  )
+    <Routes>
+      <Route path="/" element={<Home />} />
+      <Route path="/register" element={<Register />} />
+    </Routes>
+  );
 }
 
-export default App
+export default App;
