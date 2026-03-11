@@ -1,11 +1,13 @@
-import React from 'react';
+import React from "react";
 
-const Main = () => {
+const Main = ({ children, className }) => {
     return (
-        <main className="flex-1 max-w-7xl mx-auto w-full md.px-2 1g:px-0">
-            Test
+        <main
+            className={`flex-1 max-w-7xl mx-auto w-full md:px-2 lg:px-0 pt-5 ${className}`}
+        >
+            {children}
         </main>
-    )
+    );
 };
 
 export default Main;

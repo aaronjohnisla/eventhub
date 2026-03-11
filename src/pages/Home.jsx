@@ -1,16 +1,17 @@
-import React from 'react'
-import Header from '../components/Header.jsx'
-import Footer from '../components/Footer.jsx'
-import Main from '../components/Main.jsx'
+import React from "react";
+import Header from "../components/Header.jsx";
+import Main from "../components/Main.jsx";
+import Footer from "../components/Footer.jsx";
+import PageWrapper from "../components/Pagewrapper.jsx";
 
 const Home = () => {
     return (
-        <div className="flex flex-col min-h-screen">
+        <PageWrapper>
             <Header />
-            <Main />
+            <Main>This is the homepage</Main>
             <Footer />
-        </div>
+        </PageWrapper>
     );
 };
 
-export default Home
+export default Home;
